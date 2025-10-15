@@ -1,16 +1,19 @@
 ## Hi there 👋
 
-<!--
-**Will-the-Rat/Will-the-Rat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm William Jasper Wilkey IV
+## About Me
 
-Here are some ideas to get you started:
+- 🏦 I'm currently a student at Wayne State College
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 📚 I’m a beginner level coder
+
+- 🧠 I am open to learning new things along my way.
+
+- 😄 Pronouns: He/Him
+
+- ⚡ Fun fact: I love animals, and even write poetry
+
+- 📫 How to reach me **william_wilkey8@outlook.com**
+
+I am new to coding applications, but I was exposed to the coding scene from a young age. I have a long way to go but that is alright.
 -->
